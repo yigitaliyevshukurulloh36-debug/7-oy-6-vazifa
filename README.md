@@ -3,8 +3,9 @@
 Assalomu alekum 
 
 
-ustoz men messages ni faqat qoshish uchun emas boshqa narsalarga ham ishlatdim ya'ni login qilinmasdan layk bossa login qiling
-deb chiqarib berishi uchun va qiziqarli foydali ekan !
+ustoz men messages ni faqat qoshish, o'zgartirish, ochirish uchun emas boshqa narsalarga ham ishlatdim
+ya'ni login qilinmasdan layk bossa login qiling deb chiqarib berishi uchun va qiziqarli foydali ekan !
+va masaln ad_message qilib request , messages.INFO shunaqa qilib ham ishlatish mumkin ekan buni ham sinab kordim
 
 pagination da mavjud bo'lgan sahifasini oddiy matn kabi bosssa ishlamaydigan qilish mengga boshqacha darajada yoqdi 😁
 
@@ -18,4 +19,5 @@ to'g'ri boshqa joylardaham gpt foydalandim boshqa joylarda tushunmaganimni tushu
 lekin rating ning html da  bog'lanishi da gpt yozib berdi view esa unchalik murakkkab emas ekan,
 shunchaki raitingda 2 yoki 3- yulduz bosilsa value orqali nechta yulduz tolishini belgilashni va 
 for lobda qanday aylanishini tushunishga harakat qildim mukammmal emasku lekin tushunchaga ega bo'ldim !
+
 
